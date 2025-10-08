@@ -1,0 +1,6 @@
+@WebAPI_DatabasefirstApproach_HostAddress = http://localhost:5209
+
+GET {{WebAPI_DatabasefirstApproach_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
